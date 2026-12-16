@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-brand: 'Cinzel', 'Playfair Display', Georgia, serif;
+
+  --color-navy: #102B52;
+  --color-navy-deep: #081A33;
+  --color-navy-secondary: #183C69;
+  --color-gold: #C5A04A;
+  --color-gold-light: #E4CB83;
+  --color-botanical: #43845B;
+  --color-botanical-deep: #234D39;
+  --color-ivory: #F8F7F2;
+  --color-body: #344054;
+  --color-muted: #697586;
+  --color-border-soft: #E4E7EC;
+}
+
+/* Custom baseline styling */
+html, body {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Subtle luxury gold gradient utilities */
+.gradient-gold {
+  background: linear-gradient(135deg, #C5A04A 0%, #E4CB83 50%, #C5A04A 100%);
+}
+
+.gradient-gold-text {
+  background: linear-gradient(135deg, #D4AF37 0%, #F5E6AB 50%, #C5A04A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-navy {
+  background: linear-gradient(180deg, #081A33 0%, #102B52 100%);
+}
+
+.gradient-dark-radial {
+  background: radial-gradient(circle at 50% 20%, rgba(24, 60, 105, 0.45) 0%, rgba(8, 26, 51, 1) 70%);
+}
+
+/* Luxury card surface */
+.card-premium {
+  background: #FFFFFF;
+  border: 1px solid #E4E7EC;
+  border-radius: 1.25rem;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+}
+
+.card-premium:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px -12px rgba(16, 43, 82, 0.08);
+  border-color: rgba(197, 160, 74, 0.45);
+}
+
+/* Dark card variant for bio-refinery & authority sections */
+.card-premium-dark {
+  background: rgba(16, 43, 82, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1.25rem;
+  backdrop-filter: blur(12px);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-premium-dark:hover {
+  transform: translateY(-4px);
+  border-color: rgba(197, 160, 74, 0.7);
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.4);
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-delay: 0s !important;
+    transition-duration: 0s !important;
+  }
+}

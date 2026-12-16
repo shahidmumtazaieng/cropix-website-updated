@@ -1,0 +1,8 @@
+{
+  "name": "Cropix International (SMC Pvt.) Ltd.",
+  "description": "Official corporate platform connecting botanical resources, sustainable consumer products, bio-refinery innovation, biofertilizers, and global trade intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
