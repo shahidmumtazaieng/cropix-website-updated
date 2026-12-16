@@ -1,7 +1,5 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
 
+<<<<<<< HEAD
 # Run and deploy your AI Studio app
 
 This contains everything you need to run your app locally.
@@ -27,3 +25,5 @@ Configure the Node.js application to use Node.js 22, run `bun install` (or
 `npm run build`) as the build command. Set the entry file to `server.js` and
 the start command to `bun run start` (or `npm start`). The server serves the
 Vite production build from `dist` and listens on Hostinger's `PORT`.
+=======
+>>>>>>> 9ccb5bfe62658e0a6f00a3fbd7c24bff6863f9e5
